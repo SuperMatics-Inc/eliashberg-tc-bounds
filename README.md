@@ -1,4 +1,5 @@
 # Sharp bounds on the Eliashberg critical temperature
+Research record: [Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures](https://supermatics.io/research/eliashberg-bounds).
 
 This supplement accompanies D. Rens, “Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling–Altshuler–Yuzbashyan conjectures” ([arXiv:2611.20496](https://arxiv.org/abs/2611.20496)). Lean formalizes the finite-dimensional core. Two independent calculations certify the Einstein inequality in Appendix A, one in Arb ball arithmetic and the other over the rationals. The archived supplement is [10.5281/zenodo.24270482](https://doi.org/10.5281/zenodo.24270482).
 
