@@ -51,3 +51,11 @@ On 9 November 2026 both certificates passed from a clean copy on arm64 macOS wit
 ## Licence
 
 The code, Lean sources, data and documentation in this supplement are released under the Apache License, Version 2.0 (`LICENSE`).
+
+## How to cite
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24270482.svg)](https://doi.org/10.5281/zenodo.24270482)
+
+For citation, see the associated Zenodo record: [Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts](https://doi.org/10.5281/zenodo.24270482).
+
+See [CITATION.cff](CITATION.cff) for citation metadata.
