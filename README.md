@@ -54,8 +54,8 @@ The code, Lean sources, data and documentation in this supplement are released u
 
 ## How to cite
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24270482.svg)](https://doi.org/10.5281/zenodo.24270482)
+[![DOI](https://zenodo.org/badge/DOI/10.48550/arXiv.2611.20496.svg)](https://doi.org/10.48550/arXiv.2611.20496)
 
-For citation, see the associated Zenodo record: [Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts](https://doi.org/10.5281/zenodo.24270482).
+For citation, see the associated records: [Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures](https://doi.org/10.48550/arXiv.2611.20496); [Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts](https://doi.org/10.5281/zenodo.24270482).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
