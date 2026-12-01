@@ -1,11 +1,15 @@
-"""Assemble the files for a journal submission in submission/.
+"""Assemble the historical Springer Nature journal submission in submission/.
 
 The Springer Nature template requires a single TeX source. This script
 inserts values.tex into main.tex, compiles it with Tectonic and keeps the
 bibliography. It also copies the class files and figures, archives the
 supplement and writes SHA-256 digests to MANIFEST.txt.
 
-Run: python scripts/flatten.py [--tectonic PATH]
+Run in the original journal source tree: python scripts/flatten.py [--tectonic PATH]
+That tree must have main.tex with one \\input{values.tex}, the generated
+values.tex, refs.bib, sn-jnl.cls, sn-mathphys-num.bst, the referenced figures,
+SUPPLEMENT-README.md and SUPPLEMENT-LICENSE, and ../shared/figstyle.py.
+This is not a build entry point for the readable supplement; see BUILD.md.
 """
 
 from __future__ import annotations

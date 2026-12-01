@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the preprint and this supplement."
+message: "Please cite the preprint and this supplement. The 23-page manuscript is at paper/main.pdf; BUILD.md records its SHA-256 digest. The licence applies to the supplement's code, Lean sources, data and supporting documentation, not the manuscript or cited works."
 title: "Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts"
 type: software
 version: 1.0.0
@@ -11,7 +11,7 @@ authors:
   - family-names: Rens
     given-names: Davis
     affiliation: "SuperMatics Inc."
-    email: davis@supermatics.io
+    email: davisrens@gmail.com
 keywords:
   - Eliashberg theory
   - superconductivity
@@ -22,11 +22,12 @@ keywords:
   - interval arithmetic
 preferred-citation:
   type: article
-  title: "Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling–Altshuler–Yuzbashyan conjectures"
+  title: "Sharp bounds on the Eliashberg critical temperature: a comparison principle, convexity in the spectrum, and the Kiessling-Altshuler-Yuzbashyan conjectures"
   authors:
     - family-names: Rens
       given-names: Davis
       affiliation: "SuperMatics Inc."
   year: 2026
   doi: 10.48550/arXiv.2611.20496
+  url: https://arxiv.org/abs/2611.20496
   status: preprint

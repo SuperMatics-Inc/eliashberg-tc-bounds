@@ -10,6 +10,29 @@ permissions:
   contents: read
 
 jobs:
+  manuscript:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tectonic 0.17.0
+        run: |
+          curl -fsSL https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz -C "$RUNNER_TEMP" tectonic
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Verify and build the clean manuscript archive
+        env:
+          SOURCE_DATE_EPOCH: '1795996800'
+        run: |
+          mkdir "$RUNNER_TEMP/source" "$RUNNER_TEMP/output"
+          git archive --format=tar HEAD | tar -xf - -C "$RUNNER_TEMP/source"
+          cd "$RUNNER_TEMP/source"
+          sha256sum --strict -c MANIFEST.sha256
+          test -z "$(find paper \( -name 'sn-jnl.cls' -o -name '*.bst' -o -name '*.bbl' \) -print)"
+          tectonic -X compile paper/main.tex --keep-logs --outdir "$RUNNER_TEMP/output"
+          test -s "$RUNNER_TEMP/output/main.pdf"
+          if grep -Ei '^(!|LaTeX[^:]* Warning:|Package [^ ]+ Warning:|Class [^ ]+ Warning:|Overfull|Underfull)|badness 10000' "$RUNNER_TEMP/output/main.log"; then
+            exit 1
+          fi
+
   certificates:
     runs-on: ubuntu-24.04
     steps:
@@ -49,7 +72,7 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: lean
-      - name: Check the axioms of the 16 theorems in Table 1
+      - name: Check the axioms of the 16 theorems in Table 2
         working-directory: lean
         run: |
           lake env lean AxiomCheck.lean | tee axioms.txt

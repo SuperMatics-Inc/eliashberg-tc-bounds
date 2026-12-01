@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+from decimal import ROUND_DOWN, Decimal
 from pathlib import Path
 
 PAPER = Path(__file__).resolve().parents[1]
@@ -57,7 +58,7 @@ def main() -> None:
         'RegTwoCells': str(len(cells)),
         'RegTwoN': str(r['region2']['N']),
         'RegTwoRatio': str(r['region2']['grid_ratio']),
-        'RegTwoWorstMargin': f'{100 * worst["margin_rel"]:.2f}',
+        'RegTwoWorstMargin': str(Decimal(str(worst['margin_rel'])).scaleb(2).quantize(Decimal('0.01'), rounding=ROUND_DOWN)),
         'RegTwoWorstLo': worst['vl'],
         'RegTwoWorstHi': worst['vu'],
         'RegTwoBeta': ceil_dec(float(mid(r['region2']['beta'], 0)), 6),
