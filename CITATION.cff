@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the preprint and this supplement. The 23-page manuscript is at paper/main.pdf; BUILD.md records its SHA-256 digest. The licence applies to the supplement's code, Lean sources, data and supporting documentation, not the manuscript or cited works."
+message: "Please cite the preprint and this supplement. The manuscript at paper/main.pdf has 23 pages and 291,427 bytes; BUILD.md records its SHA-256 digest. The licence applies to the supplement's code, Lean sources, data and supporting documentation, not the manuscript or cited works."
 title: "Supplement to 'Sharp bounds on the Eliashberg critical temperature': Lean formalization, computer-assisted certificates and scripts"
 type: software
 version: 1.0.0

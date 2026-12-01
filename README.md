@@ -54,7 +54,7 @@ python -m pip install matplotlib numpy
 python paper/figures/make_figures.py
 ```
 
-The [reference PDF](paper/main.pdf) is 23 pages and 291,023 bytes. It was built from a clean Git archive with Tectonic 0.17.0 and `SOURCE_DATE_EPOCH=1795996800`. See [BUILD.md](BUILD.md) for the SHA-256 digest and the clean archive rebuild and byte comparison, and [CHANGES-READABLE.md](CHANGES-READABLE.md) for the statement comparison against the 21-page arXiv:2611.20496 baseline.
+The [reference PDF](paper/main.pdf) is 23 pages and 291,427 bytes. It was built from a clean Git archive with Tectonic 0.17.0 and `SOURCE_DATE_EPOCH=1795996800`. See [BUILD.md](BUILD.md) for the SHA-256 digest and the clean archive rebuild and byte comparison. [CHANGES-READABLE.md](CHANGES-READABLE.md) records how to run the statement audit with the arXiv:2611.20496 source.
 
 ## Lean
 

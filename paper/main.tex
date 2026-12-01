@@ -203,13 +203,14 @@ Since $\omega_n-\omega_m=2\pi T(n-m)$, the interaction depends only on the trans
 \begin{equation}\label{eq:kernel}
 \lambda(\omega_n-\omega_m)=\lambda\,a_{|n-m|},\qquad a_j=a_j(P,T):=\int_0^\infty\frac{\omega^2}{\omega^2+(2\pi Tj)^2}\,P(d\omega),
 \end{equation}
-so that $a_0=1$ and $1>a_1\ge a_2\ge\dots>0$. Put $w_n:=2n+1$ and $A_n:=\sum_{j=1}^na_j$.
+so that $a_0=1$ and $1>a_1\ge a_2\ge\dots>0$.
 
+We look for even solutions, $\Delta_{-n-1}=\Delta_n$. Throughout the reduced equations and operator matrices, $n,m\ge0$. Put $w_n:=2n+1$ and $A_n:=\sum_{j=1}^na_j$.
 Even-frequency symmetry and telescoping give the mass-renormalization factor in~\eqref{eq:Zsol}. Appendix~\ref{app:derivation} shows the summation.
 \begin{equation}\label{eq:Zsol}
 Z_n=1+\frac{\lambda\,(1+2A_n)}{w_n}.
 \end{equation}
-Using the same symmetry in the gap equation and rescaling the gap by frequency gives the symmetric eigenvalue problem~\eqref{eq:eig} with operator~\eqref{eq:K}. Appendix~\ref{app:derivation} gives the cancellation and rescaling.
+Using the same symmetry in the gap equation and setting $\xi_n:=\Delta_n/\sqrt{w_n}$ gives the symmetric eigenvalue problem~\eqref{eq:eig} with operator~\eqref{eq:K}. Appendix~\ref{app:derivation} gives the cancellation and rescaling.
 \begin{equation}\label{eq:eig}
 \xi=\lambda\,K[a]\,\xi,
 \end{equation}
@@ -223,7 +224,7 @@ k(P,T):=\Sp K[a(P,T)]
 \]
 is the largest eigenvalue. The critical temperature is therefore the temperature at which $\lambda\,k(P,T)=1$.
 
-In KAY's spin-chain formulation, $y_n=\xi_n/\sqrt{w_n}=\Delta_n/w_n$ is, to linear order, $\pi T$ times the spin angle $\theta_n$ of~\cite{KAY2025II,YuzbashyanAltshuler2022SpinChain}. It is proportional to $\Delta_n/\omega_n$ rather than to the gap itself. The condition $\xi\in\ell^2$ means $\sum_n\Delta_n^2/w_n<\infty$.
+In KAY's spin-chain formulation, $y_n=\xi_n/\sqrt{w_n}=\Delta_n/w_n$ is, to linear order, $\pi T$ times the spin angle $\theta_n$ of~\cite{KAY2025II,YuzbashyanAltshuler2022SpinChain}. It is proportional to $\Delta_n/\omega_n$ rather than to the gap itself. The condition $\xi\in\ell^2$ means $\sum_{n\ge0}\Delta_n^2/w_n<\infty$.
 
 Using the rescaled sequence $y$ above, define
 \[
@@ -260,7 +261,7 @@ Here $T_j$ (Toeplitz) couples frequencies at distance $j$, $H_j$ (Hankel) couple
 \noindent\begin{minipage}{\linewidth}
 \centering
 \includegraphics[width=\linewidth]{figures/pieces.pdf}
-\captionof{figure}{Sign pattern of the transfer operator $M_j$ in~\eqref{eq:Mj} for $j=3$ on the first ten Matsubara frequencies. The panels show the pairing terms $T_j$ and $H_j$, the diagonal term $-D_j$, and their sum. Positive entries are solid blue and negative entries are hatched orange. The operator $M_j$ is indefinite, but Lemma~\ref{lem:mu} shows that it is non-negative on the cone containing the optimizer.}
+\captionof{figure}{Sign pattern of the transfer operator $M_j$ in~\eqref{eq:Mj} for $j=3$ on the first ten positive Matsubara frequencies. The panels show the pairing terms $T_j$ and $H_j$, the diagonal term $-D_j$, and their sum. Positive entries are solid blue and negative entries are hatched orange. The operator $M_j$ is indefinite, but Lemma~\ref{lem:mu} shows that it is non-negative on the cone containing the optimizer.}
 \label{fig:pieces}
 \end{minipage}
 
@@ -356,7 +357,7 @@ and $T$ obeys the bounds of Theorem~\ref{thm:moments}. The same holds for the tr
 
 Corollary~\ref{cor:coulomb} makes rigorous, in this model, Leavens's remark that the bounds for $\mu^*=0$ also apply for $\mu^*>0$~\cite[Sect.~3]{Leavens1975,Leavens1977}. It says nothing about uniqueness of the instability temperature when $\mu^*>0$: the Coulomb term is negative and frequency independent, and the optimizer need not lie in the cone $\cone$.
 
-The last result concerns the quadratic forms behind KAY's finite-dimensional analysis. For $N\ge1$, a sequence $a$ and $\theta\in\RR^N$ put
+The last result concerns the quadratic forms behind KAY's finite-dimensional analysis. For $N\ge1$, index the coordinates of $\theta\in\RR^N$ from $0$ to $N-1$. For a sequence $a$ and such a vector $\theta$, put
 \[
 \begin{aligned}
 \mathcal G_N[a](\theta)&:=\sum_{n,m<N}\theta_n\big[(1-\delta_{nm})a_{|n-m|}+a_{n+m+1}\big]\theta_m-\sum_{n<N}2A_n\,\theta_n^2,\\
